@@ -22,7 +22,7 @@ export function Hero() {
 
         <div className="flex flex-col sm:flex-row gap-4 justify-center animate-fade-in opacity-0 [animation-delay:400ms] [animation-fill-mode:forwards]">
           <button className="px-8 py-3 rounded-lg bg-gradient-to-r from-purple-600 to-purple-700 text-white font-medium hover:from-purple-500 hover:to-purple-600 transition-all duration-300 hover:shadow-lg hover:shadow-purple-500/25 hover:scale-105">
-            <a href="https://wa.me/17866846690" target="_blank">Consult Our Plans</a>
+            <a href="tel:14695632546" target="_blank" rel="noopener noreferrer">Consult Our Plans</a>
           </button>
           <button className="px-8 py-3 rounded-lg border border-border text-foreground font-medium hover:bg-secondary transition-all duration-300 hover:scale-105">
             View Our Services
